@@ -14,7 +14,7 @@ I am open to SDE and AI/ML internships. Remote work is fine at any time of year,
 | Area | Range |
 |---|---|
 | AI, ML and DL | Computer vision, CNNs, RNNs and sequence models, transformers, audio and speech, image models, knowledge graphs, NLP, LLM agents, RAG (agentic, graph, self and adaptive), decision models (Jev, Laya), generative models, classical ML and forecasting |
-| Agent engineering | Harness, context, prompt and loop engineering, agent skills, evaluation harnesses |
+| Agent engineering | Harness, Context, Prompt and Loop engineering, Agent skills, Evaluation Harnesses |
 | Software engineering | Backend and APIs, full-stack web apps, databases, testing and CI, deployment. Intern and fresher roles now, growing toward senior-level ownership |
 
 The projects below cover LLM agents, RAG, speech and sequence models, on-device ML and full-stack apps.
