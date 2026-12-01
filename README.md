@@ -159,9 +159,6 @@ It uses Svelte 5, TypeScript, FastAPI and Vercel, and CI runs pytest, Vitest and
 ## Stack
 
 Python, C++, C, Go, TypeScript, SQL. 
-
-LangGraph, agent harnesses and skills, RAG, Jev and Laya decision models, Google AI studio, Google ADK, PyTorch, Mamba, MediaPipe. 
-
+LangGraph, Agent Harnesses and Skills, RAG, Jev and Laya decision models, Google AI Studio, Google ADK, PyTorch, Mamba, MediaPipe. 
 FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime.
-
 Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, pytest, Vitest and Playwright.
