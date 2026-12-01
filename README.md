@@ -59,6 +59,19 @@ A hackathon team project. I wrote about nine tenths of the code. Scout finds tre
 </details>
 
 <details>
+<summary><b>Talent-Bridge</b>: scores a cricket clip against pro players, shot by shot, and lets coaches find athletes</summary>
+
+<br>
+
+An athlete films a short bowling or batting clip. MediaPipe reads the body pose in the browser, so the video never leaves the phone. The Go server finds the phases of the action, lines it up with pro references of the same shot and camera view by dynamic time warping (written by hand), and gives a score, the closest pro and the faults to fix first. A coach agent built with Google ADK for Go and Gemini explains the result, but it can only use numbers and drills that the server gave it, and an eval in CI fails the build if it writes a number of its own. A shot is offered only when its pro references pass a leave-one-pro-out test. Athletes can opt in to a scouting list, and a coach sees their contact details only after the athlete accepts a request.
+
+It started as a hackathon build in February 2026 that the team did not finish, and I rebuilt it in November 2026. It uses Go, SolidJS, PostgreSQL on Neon, Docker and Azure Container Apps, with Google sign-in, server-side sessions and CI that runs Go tests, Vitest and Playwright. Only fast bowling side-on has enough pro references to be offered today, front-on scores from 2D points are less exact, and guardian consent for under-18 athletes is self-declared.
+
+[Repository](https://github.com/v1d1tt/talent-bridge) · [Live app](https://talent-bridge.livelyplant-beb9c42a.malaysiawest.azurecontainerapps.io)
+
+</details>
+
+<details>
 <summary><b>Pluvial-AI</b>: 1st prize at the AIMS x Mireye hackathon (team of 3)</summary>
 
 <br>
@@ -145,7 +158,7 @@ It uses Svelte 5, TypeScript, FastAPI and Vercel, and CI runs pytest, Vitest and
 
 ## Stack
 
-Python, C++, C, TypeScript, SQL. 
-LangGraph, agent harnesses and skills, RAG, Jev and Laya decision models, Google AI studio, PyTorch, Mamba. 
-FastAPI, Streamlit, Svelte, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime.
-Git, Linux, GitHub Actions, Vercel, pytest, Vitest and Playwright.
+Python, C++, C, Go, TypeScript, SQL. 
+LangGraph, agent harnesses and skills, RAG, Jev and Laya decision models, Google AI studio, Google ADK, PyTorch, Mamba, MediaPipe. 
+FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime.
+Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, pytest, Vitest and Playwright.
