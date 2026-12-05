@@ -72,6 +72,19 @@ It started as a hackathon build in February 2026 that the team did not finish, a
 </details>
 
 <details>
+<summary><b>Shrinkr</b>: a private file compressor in the browser, with my own C++ compression code in WebAssembly</summary>
+
+<br>
+
+A browser extension that compresses files on your own computer, with no server, no account and no network request. Every algorithm is my own C++, compiled to WebAssembly with Emscripten. Any file becomes a standard `.gz`, a `.zip` or my own `.shr` format. Max mode uses optimal parsing as a shortest path and block splitting, and is 8.2 % smaller than `gzip -9` on the Canterbury Corpus, within 0.2 % of zopfli. `.shr` uses an SA-IS suffix array, the Burrows-Wheeler transform and rANS, and is smaller than `bzip2 -9` in total. It also has a lossless PNG optimizer, lossy PNG with k-means and a k-d tree, a JPEG encoder with trellis quantization and a binary search to a size target, a FLAC encoder with Levinson-Durbin LPC, and an MP4 box parser with H.264 re-encode through WebCodecs. Each result is decoded again by my own decoders and checked by SHA-256, or SSIM and PSNR for lossy output.
+
+Initially a team project for SSE, DTU, that used JavaScript libraries for every algorithm, and I rebuilt it alone in December 2026. One repo builds Chrome, Edge, Firefox and Safari, and CI runs GoogleTest, Vitest, Playwright and libFuzzer with sanitizers on every reader of untrusted files. It is not in the Chrome Web Store or the App Store, so Chrome and Safari users load the release ZIP by hand, and Safari opens a full tab instead of a popup. Max mode is slow by design.
+
+[Repository](https://github.com/v1d1tt/Shrinkr), [Release v0.2.0](https://github.com/v1d1tt/Shrinkr/releases/tag/v0.2.0)
+
+</details>
+
+<details>
 <summary><b>Pluvial-AI</b>: 1st prize at the AIMS x Mireye hackathon (team of 3)</summary>
 
 <br>
@@ -160,5 +173,5 @@ It uses Svelte 5, TypeScript, FastAPI and Vercel, and CI runs pytest, Vitest and
 
 Python, C++, C, Go, TypeScript, SQL.  
 LangGraph, Agent Harnesses and Skills, RAG, Jev and Laya decision models, Google AI Studio, Google ADK, PyTorch, Mamba, MediaPipe.  
-FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime.  
-Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, pytest, Vitest and Playwright.
+FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime, WebAssembly (Emscripten).  
+Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, CMake, GoogleTest, libFuzzer, pytest, Vitest and Playwright.
