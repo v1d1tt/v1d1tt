@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://linkedin.com/in/viditarora18"><img src="assets/banner.svg" alt="Vidit Arora. Agents, Harnesses, Skills and Agentic RAG. Built, deployed, evaluated. Open to SDE and AI/ML internships, remote all year, on-site in summer 2027." width="100%"></a>
+  <a href="https://linkedin.com/in/viditarora18"><img src="assets/banner.svg?v=2" alt="Vidit Arora. Agents, Harnesses, Skills and Agentic RAG. Built, deployed, evaluated. Open to SDE and AI/ML internships, remote all year, on-site in summer 2027." width="100%"></a>
 </div>
 I am a B.Tech Software Engineering student at Delhi Technological University (DTU), class of 2029, with a CGPA of 9.6/10 and Department Rank 3 after two semesters 🦦. 
 
@@ -7,7 +7,7 @@ I build LLM agent systems with LangGraph and run deep learning experiments in Py
 
 I am open to SDE and AI/ML internships. Remote work is fine at any time of year, and I can work on-site anywhere in the world for summer 2027, across time zones. I am authorized to work in India and will apply for work authorization in other countries.
 
-[LinkedIn](https://linkedin.com/in/viditarora18) · [Email](mailto:viditarora18@gmail.com) · [Resume](resume.pdf) · [Kaggle](https://www.kaggle.com/viditarora18) · [Hugging Face](https://huggingface.co/v1d1tt) · [Medium](https://medium.com/@v1d1tt) · [LeetCode](https://leetcode.com/u/viditarora/) · New Delhi, India
+[LinkedIn](https://linkedin.com/in/viditarora18) · [Email](mailto:viditarora18@gmail.com) · [Resume](resume.pdf) · [Kaggle](https://www.kaggle.com/viditarora18) · [Hugging Face](https://huggingface.co/v1d1tt) · [Medium](https://medium.com/@v1d1tt) · [LeetCode](https://leetcode.com/u/viditarora/) · [Buy me a coffee](https://buymeacoffee.com/v1d1tt) · New Delhi, India
 
 ## What I work on
 
