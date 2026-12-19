@@ -89,7 +89,7 @@ Initially a team project for SSE, DTU, that used JavaScript libraries for every 
 
 <br>
 
-I proposed the project idea and wrote one third of the code. A teammate committed it to the original repository, so its commit history does not show my account. For a US address, an Investigator and a Skeptic argue and an Adjudicator rules. Every claim must cite a sampled map point, paid data is fetched only after the user confirms a quote, and "unresolved" is an accepted verdict. The team ingested 395,783 Houston 311 complaints. The repository's backtest covers 50 cases (78.6% precision, 30.6% recall) and its NYC negative control covers 10.
+For a US address, an Investigator and a Skeptic argue over flood and soil risk, and an Adjudicator rules. Every claim must cite a sampled map point, and "unresolved" is an accepted verdict when the soil data cannot answer. After the hackathon the team rebuilt it to run on a laptop at no cost: Gemini free tier through the OpenAI Agents SDK, local Postgres, a monthly limit on paid map lookups, and saved runs that replay with no calls. The new backtest removed a time leak from the hackathon version. On 50 held-out Houston 311 cases it reaches 39% recall at 56% precision, and a plain repeat-complaint rule still does slightly better. The statistics are in an R and Quarto report.
 
 [Repository](https://github.com/v1d1tt/Pluvial-AI)
 
@@ -171,7 +171,7 @@ It uses Svelte 5, TypeScript, FastAPI and Vercel, and CI runs pytest, Vitest and
 
 ## Stack
 
-Python, C++, C, Go, TypeScript, SQL.  
-LangGraph, Agent Harnesses and Skills, RAG, Jev and Laya decision models, Google AI Studio, Google ADK, PyTorch, Mamba, MediaPipe.  
-FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, SQLite, PostgreSQL, ONNX Runtime, WebAssembly (Emscripten).  
-Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, CMake, GoogleTest, libFuzzer, pytest, Vitest and Playwright.
+Python, C++, C, Go, TypeScript, SQL, R.  
+LangGraph, Agent Harnesses and Skills, RAG, Jev and Laya decision models, Google AI Studio, Google ADK, OpenAI Agents SDK, PyTorch, Mamba, MediaPipe.  
+FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, MapLibre, SQLite, PostgreSQL, ONNX Runtime, WebAssembly (Emscripten).  
+Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, CMake, GoogleTest, libFuzzer, pytest, Vitest, Playwright and Quarto.
