@@ -109,6 +109,19 @@ The reported SI-SDR is 1.63, 3.38, 4.08 and 4.21 dB for two to five speakers, wh
 </details>
 
 <details>
+<summary><b>Autoencoder-Testing</b>: how many numbers does a handwritten letter need? About 32</summary>
+
+<br>
+
+A controlled experiment on EMNIST letters. A 28×28 picture is 784 numbers. My best model, a residual CNN, squeezes it into 32 and redraws it, and a separate classifier still reads 93% of the redrawn letters, against 94.6% of the real ones. I compared six autoencoders (dense, CNN, residual CNN, skip CNN, VAE and VQ-VAE) and PCA over 84 runs, with the same training recipe and three seeds for each neural model. The skip model has the lowest error, but a swap test shows that it ignores its code and copies the letter through the shortcuts.
+
+It began as a first-year project for the ML team of AIMS-DTU, as a Kaggle notebook and a PDF. I repeated it in December 2026 and corrected the conclusions that did not hold. It uses PyTorch, and a TypeScript page runs the trained models in the browser on a letter that you draw. The letters are small and grey, so the sizes do not carry over to photos, and the readable score depends on one classifier.
+
+[Repository](https://github.com/v1d1tt/Autoencoder-Testing) · [Live demo](https://letters.viditarora.me/)
+
+</details>
+
+<details>
 <summary><b>Opening Radar</b>: live job and internship finder, ranked by the Laya decision model</summary>
 
 <br>
