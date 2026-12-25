@@ -85,6 +85,21 @@ Initially a team project for SSE, DTU, that used JavaScript libraries for every 
 </details>
 
 <details>
+<summary><b>Yardstick</b>: a demo general store that shows every product at its true size, with a store engine in Rust</summary>
+
+<br>
+
+Most online stores show a ring and a sofa in pictures of the same size. Yardstick knows the width, depth and height of all 330 products, so it can draw a list at one scale, show a product next to a person or a door, and find what fits a gap in your room. Search reads limits such as `lamp under $60` or `desk max 120 cm wide` and corrects typing mistakes. The store also has a cart with undo, checkout, order tracking, returns and 3D views for 26 products.
+
+One engine decides search, filters, prices, orders and stock. It is written by hand in Rust without a search or store library, compiled to WebAssembly, and runs in a Web Worker in the browser. The build writes 416 finished HTML pages with Vue. CI runs 86 engine tests, 547 unit tests and 157 Playwright tests, and Lighthouse on a phone gives 99 for the home page and 100 for a product page.
+
+It began as a third-semester data structures project in C++, made with a classmate, and I rebuilt it in December 2026. It is a demo with no server: nothing is sold, orders and accounts stay in the browser, and the sign-in protects nothing. Photos and 3D models come from the Amazon Berkeley Objects dataset, and the names, prices and reviews are made up.
+
+[Repository](https://github.com/v1d1tt/YardStick) · [Live app](https://yardstick-store.vercel.app)
+
+</details>
+
+<details>
 <summary><b>Pluvial-AI</b>: 1st prize at the AIMS x Mireye hackathon (team of 3)</summary>
 
 <br>
@@ -184,7 +199,7 @@ It uses Svelte 5, TypeScript, FastAPI and Vercel, and CI runs pytest, Vitest and
 
 ## Stack
 
-Python, C++, C, Go, TypeScript, SQL, R.  
+Python, C++, C, Go, Rust, TypeScript, SQL, R.  
 LangGraph, Agent Harnesses and Skills, RAG, Jev and Laya decision models, Google AI Studio, Google ADK, OpenAI Agents SDK, PyTorch, Mamba, MediaPipe.  
-FastAPI, Streamlit, Svelte, SolidJS, Gradio, Next.js, MapLibre, SQLite, PostgreSQL, ONNX Runtime, WebAssembly (Emscripten).  
+FastAPI, Streamlit, Svelte, SolidJS, Vue, Gradio, Next.js, MapLibre, SQLite, PostgreSQL, ONNX Runtime, WebAssembly (Emscripten).  
 Git, Linux, Docker, GitHub Actions, Vercel, Azure Container Apps, CMake, GoogleTest, libFuzzer, pytest, Vitest, Playwright and Quarto.
